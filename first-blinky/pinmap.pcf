@@ -1,0 +1,12 @@
+set_io CLK P7
+set_io LEDS[0] J11
+set_io LEDS[1] K11
+set_io LEDS[2] G12
+set_io LEDS[3] H12
+set_io LEDS[4] K14
+set_io LEDS[5] J12
+set_io LEDS[6] L14
+set_io LEDS[7] K12
+set_io RESET P8
+set_io RXD P14
+set_io TXD M9
